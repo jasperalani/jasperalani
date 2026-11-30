@@ -27,8 +27,7 @@
 
 - 🍕 About me **I love food. Especially pizza... and ramen!**
 
-<br><br>
-![https://github.com/jasperalani/github-stats/](https://raw.githubusercontent.com/jasperalani/github-stats/master/generated/overview.svg#gh-dark-mode-only) ![https://github.com/jasperalani/github-stats/](https://raw.githubusercontent.com/jasperalani/github-stats/master/generated/languages.svg#gh-dark-mode-only)
+[![jasperalani](https://gh-stats.com/api/jasperalani?theme=dark&widgets=name%2Cgrade%2Cimpact%2Cstreaks%2Ccollaborators%2Cfocus%2Clanguages%2Cachievements)](https://gh-stats.com)
 
 <br><br>
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
